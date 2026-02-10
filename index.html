@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <h1>Functions in javascript</h1>
+    <form onsubmit="user(event)">
+        <input type="text" placeholder="Enter your name" id="nameInput">
+        <button type="submit">Submit</button>
+    </form>
+    <h3 id="result"></h3>
+    <script>
+        function user(event){
+        event.preventDefault();// prevent page refresh
+         let name=document.getElementById("nameInput").value
+
+        //  convert name
+        let formatName=name.charAt(0).toUpperCase()+name.slice(1).toLowerCase();
+        document.getElementById("result").innerText="Formated text" + formatName
+        }
+    </script> -->
+    <!-- <h1>Functions in JavaScript</h1>
+
+<form onsubmit="user(event)">
+    <input type="text" placeholder="Enter your first name" id="nameInput"><br>
+    <input type="text" placeholder="Enter your last name" id="lastname">
+    <button type="submit">Submit</button>
+</form>
+
+<h3 id="result"></h3>
+
+<script>
+    function user(event) {
+        event.preventDefault(); 
+
+        let firstname = document.getElementById("nameInput").value;
+        let lastname=document.getElementById("lastname").value
+
+        if (firstname === "") {
+            document.getElementById("result").innerText = "Please enter a name";
+            return;
+        }
+        // convert name
+        let formatName =
+            firstname.charAt(0).toUpperCase() +
+            firstname.slice(1).toLowerCase();
+
+        let formattedname=
+            lastname.charAt(0).toUpperCase()+
+            lastname.slice(1).toLowerCase()    
+
+        document.getElementById("result").innerText =
+            "Formatted text: " + formatName + " "+ formattedname ;
+    }
+</script> -->
+
+
+    
+    <script src="main.js"></script>
+</body>
+</html>
